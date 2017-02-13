@@ -47,7 +47,7 @@ Drawing a distinction between the two allows the platform to keep track of which
 
 ## Pictures (photographs, drawings, paintings, designs)
 
-* Classes: `schema:VisualArtwork`, `bibo:Image`
+* Classes: `schema:VisualArtwork`, `bibo:Image`, `tate:Artwork`, `schema:Painting`, `schema:Photograph`
 
 ```
 </ex#id> a schema:VisualArtwork .
@@ -79,7 +79,7 @@ Note that the class that you use is dependent upon the *kind* of asset being con
 
 ## Video
 
-* Classes: `dcmitype:MovingImage`, `schema:VideoObject`, `video:Recording`, 
+* Classes: `dcmitype:MovingImage`, `schema:VideoObject`, `video:Recording`
 
 ```
 </ex.mp4> a video:Recording, dmcitype:MovingImage .
@@ -97,12 +97,16 @@ With these triples about the YouTube embed URL, the platform is able to properly
 
 ## Audio
 
+* Classes: `dcmitype:Sound`, `audio:Recording`
+
 ```
 </ex.mp3> a audio:Recording, dcmitype:Sound ;
    dct:format <http://purl.org/NET/mediatypes/application/zip> .
 ```
 
 ## Still images
+
+* Classes: `dcmitype:Image`, `foaf:Image`, `dmcitype:StillImage`
 
 ```
 </ex.jpeg> a foaf:Image, dcmitype:Image ;
