@@ -30,6 +30,12 @@ Drawing a distinction between the two allows the platform to keep track of which
   </ex#id> frbr:expression </ex.mp3> .
 ```
 
+### Properties
+
+* `mrss:content`, `media:download`, `frbr:expression`, `<http://etree.linkedmusic.org/vocab/audio>`: Specifies the URL of a directly-accessible media resource, which should be the subject of a set of triples describing it.
+* `schema:thumbnailUrl`, `foaf:depiction`, `foaf:thumbnail`, `media:depiction`, `po:depiction`, `media:thumbnail`, `tate:thumbnailUrl`, `wikidata:P18`: specifies the URL of an image resource (typically in JPEG format) which represents the work.
+* `mrss:player`: The URL of an embeddable playback page to view or listen to the work
+
 ## Audio-visual works (TV, radio, film, YouTube clips, etc.)
 
 * Classes: `po:Clip`, `po:Episode`, `po:Version`, `po:OriginalVersion`, `po:Programme`, `po:Brand`, `po:Series`, `po:ProgrammeItem`, `schema:Episode`, `schema:TVSeries`, `schema:TVEpisode`, `schema:MusicComposition`, `schema:Movie` 
