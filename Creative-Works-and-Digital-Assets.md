@@ -12,6 +12,7 @@
     4. [Still images](#still-images)
     5. [Interactive media](#interactive-media)
     6. [Software](#software)
+4. [Vocabularies](#vocabularies)
 
 # Introduction
 
