@@ -23,7 +23,7 @@ Drawing a distinction between the two allows the platform to keep track of which
 # Creative Works
 
 * Primary class: `frbr:Work`
-* Equivalent classes: `schema:CreativeWork`, `dbpedia:Work`
+* Equivalent classes: `schema:CreativeWork`, `dbpedia:Work`, `bibo:Document`
 
 ```
 </ex#id> a frbr:Work ;
@@ -46,6 +46,8 @@ Drawing a distinction between the two allows the platform to keep track of which
 
 ## Pictures (photographs, drawings, paintings, designs)
 
+* Classes: `schema:VisualArtwork`, `bibo:Image`
+
 ```
 </ex#id> a schema:VisualArtwork .
 ```
@@ -53,7 +55,7 @@ Drawing a distinction between the two allows the platform to keep track of which
 # Digital Assets
 
 * Primary class: `foaf:Document`
-* Equivalent classes: `frbr:Expression`, `sschema:DigitalDocument`, `bibo:Document`
+* Equivalent classes: `frbr:Expression`, `schema:DigitalDocument`
 
 Digital assets are instances of `foaf:Document` and/or `frbr:Expression`, although typically more specific subclasses should be employed to be useful.
 
@@ -129,9 +131,9 @@ With these triples about the YouTube embed URL, the platform is able to properly
 * [`frbr:`](http://vocab.org/frbr/core#)
 * [`foaf:`](http://xmlns.com/foaf/0.1/)
 * [`mrss:`](http://www.rssboard.org/media-rss)
-* [`media:`](https://web-payments.org/vocabs/media)
-* [`video:`](https://web-payments.org/vocabs/video)
-* [`audio:`](https://web-payments.org/vocabs/audio)
+* [`media:`](http://purl.org/media#)
+* [`video:`](http://purl.org/media/video#)
+* [`audio:`](http://purl.org/media/audio#)
 * [`po:`](http://purl.org/ontology/po/)
 * [`bibo`:](http://purl.org/ontology/po/)
 * [`schema:`](http://schema.org/)
