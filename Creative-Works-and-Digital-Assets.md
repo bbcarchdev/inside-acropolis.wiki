@@ -47,8 +47,6 @@ Note that the class that you use is dependent upon the *kind* of asset being con
     dct:licence <http://creativecommons.org/licenses/by/4.0/> .
 ``` 
 
-## Text
-
 ## Video
 
 ```
