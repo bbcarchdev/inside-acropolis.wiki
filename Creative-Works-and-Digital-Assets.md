@@ -35,8 +35,9 @@ Drawing a distinction between the two allows the platform to keep track of which
 * Classes: `po:Clip`, `po:Episode`, `po:Version`, `po:OriginalVersion`, `po:Programme`, `po:Brand`, `po:Series`, `po:ProgrammeItem`, `schema:Episode`, `schema:TVSeries`, `schema:TVEpisode`, `schema:MusicComposition`, `schema:Movie` 
 
 ```
-</ex#id> a po:Clip ;
-   foaf:isPrimaryTopicOf <https://www.youtube.com/watch?v=o9iQ8lIfyEs> .
+</ex#id> a schema:MusicComposition ;
+   dct:title "John Wayne"@en ;
+   foaf:isPrimaryTopicOf <https://www.youtube.com/watch?v=o9iQ8lIfyEs> ;
    mrss:player <https://www.youtube.com/embed/o9iQ8lIfyEs> .
 ```
 
