@@ -20,6 +20,8 @@ The Research & Education Space follows the FRBR model for describing creative wo
 
 Drawing a distinction between the two allows the platform to keep track of which resources are available to whom while maintaining proper links between them and the subjects they represent.
 
+Many vocabularies blur this distinction, however, so it may be helpful to think of *expressions* being a specialisation of *works*.
+
 # Creative Works
 
 * Primary class: `frbr:Work`
