@@ -1,3 +1,18 @@
+# Contents
+
+1. [Introduction](#introduction)
+2. [Creative works](#creative-works)
+    1. [Audio-visual works](#audio-visual-works-tv-radio-film-youtube-clips-etc)
+    2. [Written works](#written-works-books-articles-documents-etc)
+    3. [Pictures](#pictures-photographs-drawings-paintings-designs)
+3. [Digital assets](#digital-assets)
+    1. [Text](#text-web-pages-pdfs-etc)
+    2. [Video](#video)
+    3. [Audio](#audio)
+    4. [Still images](#still-images)
+    5. [Interactive media](#interactive-media)
+    6. [Software](#software)
+
 # Introduction
 
 The Research & Education Space follows the FRBR model for describing creative works and digital assets: there is a logical distinction between a conceptual creative work and one or more *expressions* of that work, some of which might be derived from one another. For example, an episode of a TV show is a creative work, but it can be expressed in a lot of different ways: a screenplay, a still image, an audio-only rendition, a clip of a filmed episode, an edit decision list (EDL), and so on.
@@ -6,12 +21,17 @@ Drawing a distinction between the two allows the platform to keep track of which
 
 # Creative Works
 
+* Primary class: `frbr:Work`
+* Equivalent classes: `schema:CreativeWork`, `dbpedia:Work`
+
 ```
 </ex#id> a frbr:Work ;
   </ex#id> frbr:expression </ex.mp3> .
 ```
 
 ## Audio-visual works (TV, radio, film, YouTube clips, etc.)
+
+* Classes: `po:Clip`, `po:Episode`, `po:Version`, `po:OriginalVersion`, `po:Programme`, `po:Brand`, `po:Series`, `po:ProgrammeItem`, `schema:Episode`, `schema:TVSeries`, `schema:TVEpisode`, `schema:MusicComposition`, `schema:Movie` 
 
 ```
 </ex#id> a po:Clip ;
@@ -21,6 +41,8 @@ Drawing a distinction between the two allows the platform to keep track of which
 
 ## Written works (books, articles, documents, etc.)
 
+* Classes: `bibo:Article`, `bibo:AcademicArticle`, `bibo:Book`, `bibo:BookSection`, `bibo:Brief`, `bibo:Chapter`, `bibo:Email`, `bibo:Excerpt`, `bibo:Issue`, `bibo:Journal`
+
 ## Pictures (photographs, drawings, paintings, designs)
 
 ```
@@ -28,6 +50,9 @@ Drawing a distinction between the two allows the platform to keep track of which
 ```
 
 # Digital Assets
+
+* Primary class: `foaf:Document`
+* Equivalent classes: `frbr:Expression`, `sschema:DigitalDocument`, `bibo:Document`
 
 Digital assets are instances of `foaf:Document` and/or `frbr:Expression`, although typically more specific subclasses should be employed to be useful.
 
@@ -39,6 +64,7 @@ Note that the class that you use is dependent upon the *kind* of asset being con
 
 ## Text (web pages, PDFs, etc.)
 
+* Classes: `dcmitype:Text`, `schema:Article`, `schema:Book`, `schema:WebPage`
 ```
 </ex.pdf> a dcmitype:Text ;
     dct:title "Example document (PDF format)"@en ;
@@ -48,6 +74,8 @@ Note that the class that you use is dependent upon the *kind* of asset being con
 ``` 
 
 ## Video
+
+* Classes: `dcmitype:MovingImage`, `schema:VideoObject`, `video:Recording`, 
 
 ```
 </ex.mp4> a video:Recording, dmcitype:MovingImage .
@@ -104,4 +132,7 @@ With these triples about the YouTube embed URL, the platform is able to properly
 * [`video:`](https://web-payments.org/vocabs/video)
 * [`audio:`](https://web-payments.org/vocabs/audio)
 * [`po:`](http://purl.org/ontology/po/)
+* [`bibo`:](http://purl.org/ontology/po/)
 * [`schema:`](http://schema.org/)
+* [`dbpedia:`](http://dbpedia.org/ontology/)
+* [`tate:`](http://www.tate.org/ontologies/collection#)
